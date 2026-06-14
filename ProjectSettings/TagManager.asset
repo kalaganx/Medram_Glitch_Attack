@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - GameMusic
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - player
+  - Water
+  - UI
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 3014642191
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Game Objects
+    uniqueID: 3651874681
+    locked: 0
+  - name: Player
+    uniqueID: 4094384047
+    locked: 0
+  - name: Hole
+    uniqueID: 1572768255
+    locked: 0
+  - name: Muro alto
+    uniqueID: 2820971555
+    locked: 0
